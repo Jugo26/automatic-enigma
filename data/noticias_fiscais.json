@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-01",
+  "researched_at": "2026-12-02",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -17,9 +17,47 @@
     "Reuters / UOL",
     "AutoData",
     "Automotive Business",
-    "Instituição Fiscal Independente / Senado"
+    "Instituição Fiscal Independente / Senado",
+    "UOL / Bright Consulting",
+    "Prefeitura de São Paulo / Nota Fiscal Paulistana"
   ],
   "articles": [
+    {
+      "id": "mercado-veiculos-novembro-2026",
+      "title": "Emplacamentos de veículos leves crescem 15,6% em novembro",
+      "source": "UOL / Bright Consulting",
+      "published": "2026-12-01",
+      "category": "Montadoras",
+      "summary": "Segundo levantamento da Bright Consulting divulgado pelo UOL, novembro registrou 262.906 emplacamentos de automóveis e comerciais leves, 3,5% acima de outubro e 15,6% acima de novembro de 2025.",
+      "impact": "Indicador para acompanhar a demanda potencial de distribuição de veículos; emplacamentos não equivalem a volumes de frete contratados.",
+      "url": "https://www.uol.com.br/carros/noticias/redacao/2026/12/01/fiat-strada-completa-15-meses-seguidos-como-carro-mais-vendido-do-brasil.htm",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "nfse-calculadora-2026-11-27",
+      "title": "NFS-e disponibiliza nova tabela de operações na calculadora de tributos em testes",
+      "source": "Portal Nacional da NFS-e",
+      "published": "2026-11-27",
+      "category": "Emissão",
+      "summary": "A documentação técnica registra a disponibilização em produção restrita da tabela cIndOp versão 1.03.00 em 27 de novembro, como parte das evoluções do Release 3.",
+      "impact": "Equipes de TI podem testar a classificação das operações e a integração com a calculadora; a disponibilização em testes não equivale à implantação em produção.",
+      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "iss-sp-guia-2026-11-27",
+      "title": "Prefeitura de São Paulo orienta emissão de guia de ISS para empresas acima do sublimite do Simples",
+      "source": "Prefeitura de São Paulo / Nota Fiscal Paulistana",
+      "published": "2026-11-27",
+      "category": "Impostos",
+      "summary": "Comunicado municipal informa que a guia de ISS próprio para prestadores acima do sublimite, referente a serviços desde novembro, estará disponível no Portal Fique em Dia a partir de 1º de dezembro.",
+      "impact": "Prestadores paulistanos abrangidos devem revisar o fluxo de recolhimento e utilizar o canal indicado pela prefeitura.",
+      "url": "https://notadomilhao.sf.prefeitura.sp.gov.br/noticias/emissao-de-guia-de-recolhimento-do-iss-pelos-prestadores-de-servicos-que-ultrapassaram-o-sublimite-do-simples-nacional/",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "stf-pedido-adiamento-reforma-2026-11-26",
       "title": "Entidades do transporte, comércio e agro pedem adiamento da reforma ao STF",
@@ -125,42 +163,6 @@
       "summary": "A Comissão de Assuntos Econômicos do Senado solicitou ao TCU estudos e metodologia do cálculo da alíquota de referência de 11,3% da CBS para 2027. O percentual ainda depende de definição legislativa.",
       "impact": "Planejamentos tributários e formação de preços para 2027 devem tratar 11,3% como referência em discussão, não como alíquota definitiva aplicável a todas as operações.",
       "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/senado-pede-explicacoes-tcu-sobre-aliquota-de-113-da-cbs",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "jetour-producao-brasil-2026-11-18",
-      "title": "Jetour anuncia aporte adicional de R$ 400 milhões para produção nacional",
-      "source": "Reuters / UOL",
-      "published": "2026-11-18",
-      "category": "Montadoras",
-      "summary": "A montadora anunciou investimento adicional de R$ 400 milhões para produzir veículos no Brasil em 2027. A localização da unidade ainda não foi confirmada pela empresa.",
-      "impact": "Acompanhar a definição da fábrica e do calendário de produção para avaliar possíveis novas rotas de distribuição de veículos; não há volumes de frete confirmados.",
-      "url": "https://economia.uol.com.br/noticias/reuters/2026/11/18/chinesa-jetour-anuncia-mais-r400-milhoes-para-produzir-no-brasil-em-2027.htm",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "rf-api-rad-2026-11-17",
-      "title": "Receita disponibiliza API de recolhimento da CBS como adquirente (RAD)",
-      "source": "Ministério da Fazenda / Receita Federal",
-      "published": "2026-11-17",
-      "category": "Impostos",
-      "summary": "Receita liberou API para consulta de recolhimentos de CBS feitos pelo adquirente e geração de DARF na modalidade RAD, com integração a sistemas corporativos.",
-      "impact": "Equipes fiscais e de TI podem avaliar integração para automatizar recolhimentos e conciliação de créditos de CBS; a disponibilização da API não obriga seu uso em todas as operações.",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-disponibiliza-api-para-emissao-do-recolhimento-como-adquirente-rad",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "nfse-homologacao-bh-2026-11-17",
-      "title": "NFS-e Nacional testa novos códigos e funcionalidades da Reforma Tributária",
-      "source": "Portal Nacional da NFS-e",
-      "published": "2026-11-17",
-      "category": "Emissão",
-      "summary": "O Comitê Gestor da NFS-e realiza entre 16 e 19 de novembro, no Serpro em Belo Horizonte, homologações de funcionalidades para novos fatos geradores, códigos 99.02 a 99.05, DANFSE, identificador com série da DPS e NFS-e Via.",
-      "impact": "Equipes fiscais e desenvolvedores devem acompanhar a homologação e futuras publicações de leiautes; o comunicado trata de testes e não estabelece, por si só, nova obrigação de emissão.",
-      "url": "https://www.gov.br/nfse/pt-br/noticias/comite-gestor-da-nfs-e-realiza-nova-etapa-de-homologacao-de-funcionalidades-para-a-reforma-tributaria-em-belo-horizonte-mg",
       "image": "",
       "verified": true
     }
