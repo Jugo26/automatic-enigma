@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-02",
+  "researched_at": "2026-12-04",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -22,6 +22,30 @@
     "Prefeitura de São Paulo / Nota Fiscal Paulistana"
   ],
   "articles": [
+    {
+      "id": "pnct-2027-2026-12-02",
+      "title": "Receita e CGIBS regulamentam programa de conformidade tributária para 2027",
+      "source": "Receita Federal / CGIBS",
+      "published": "2026-12-02",
+      "category": "Impostos",
+      "summary": "O Ato Conjunto RFB/CGIBS nº 9, publicado em 2 de dezembro, regulamenta o PNCT para 2027. A proteção contra penalidades por divergências interpretativas em obrigações acessórias depende de boa-fé, fundamentação técnica e cumprimento das condições do programa.",
+      "impact": "Documentar dúvidas interpretativas, acompanhar comunicações fiscais e corrigir inconsistências nos prazos indicados. Não se trata de anistia geral.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "regulamento-ibs-cbs-2026-12-02",
+      "title": "Fazenda e CGIBS divulgam alterações nos regulamentos do IBS e da CBS",
+      "source": "Receita Federal / CGIBS",
+      "published": "2026-12-02",
+      "category": "Impostos",
+      "summary": "A Receita Federal anunciou alterações regulamentares publicadas em 2 de dezembro, identificadas como Decreto nº 13.194 e Resolução CGIBS nº 23, destinadas a esclarecer procedimentos e apoiar a implantação dos sistemas tributários.",
+      "impact": "Revisar a documentação regulamentar atualizada com as equipes fiscais e de TI antes de modificar parâmetros de apuração e emissão.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria/",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "mercado-veiculos-novembro-2026",
       "title": "Emplacamentos de veículos leves crescem 15,6% em novembro",
@@ -139,30 +163,6 @@
       "summary": "Em reunião realizada em 18 de novembro, Receita Federal e Comitê Gestor do IBS reforçaram a coordenação dos sistemas e processos da reforma, além de orientações e canais de suporte aos contribuintes.",
       "impact": "Acompanhar os manuais, perguntas e respostas e canais oficiais durante a transição; a reunião não criou, por si só, nova obrigação fiscal.",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-comite-gestor-do-ibs-alinham-implementacao-da-reforma-tributaria-e-reforcam-compromisso-com-a-conformidade",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "rf-opcoes-ibs-cbs-2026-11-18",
-      "title": "Receita divulga resultado de opções pelo Simples Nacional e regime regular de IBS/CBS",
-      "source": "Ministério da Fazenda / Receita Federal",
-      "published": "2026-11-18",
-      "category": "Impostos",
-      "summary": "Após processamento, foram registradas 657.355 solicitações pelo Simples Nacional, sendo 376.551 deferidas e 280.804 indeferidas, e 1.090.080 opções pelo regime regular do IBS/CBS.",
-      "impact": "Empresas e contadores devem consultar a situação individual da opção e os procedimentos oficiais; números agregados não indicam o enquadramento de uma empresa específica.",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-divulga-quantidade-de-solicitacoes-de-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "senado-cbs-metodologia-2026-11-18",
-      "title": "Senado pede ao TCU explicações sobre cálculo da alíquota de referência da CBS",
-      "source": "Agência Brasil (EBC)",
-      "published": "2026-11-18",
-      "category": "Impostos",
-      "summary": "A Comissão de Assuntos Econômicos do Senado solicitou ao TCU estudos e metodologia do cálculo da alíquota de referência de 11,3% da CBS para 2027. O percentual ainda depende de definição legislativa.",
-      "impact": "Planejamentos tributários e formação de preços para 2027 devem tratar 11,3% como referência em discussão, não como alíquota definitiva aplicável a todas as operações.",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/senado-pede-explicacoes-tcu-sobre-aliquota-de-113-da-cbs",
       "image": "",
       "verified": true
     }
