@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-05",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -22,6 +22,30 @@
     "Prefeitura de São Paulo / Nota Fiscal Paulistana"
   ],
   "articles": [
+    {
+      "id": "nfe-flexibilizacao-2026-12-04",
+      "title": "Receita detalha flexibilização técnica da NF-e na reforma tributária",
+      "source": "Ministério da Fazenda",
+      "published": "2026-12-04",
+      "category": "Emissão",
+      "summary": "Comunicado de 4 de dezembro explica que a atualização da NT 2025.002 prioriza ajustes operacionais e flexibilizações iniciais para reduzir rejeições indevidas durante a adaptação dos sistemas.",
+      "impact": "Revisar as validações dos emissores e testar os ajustes técnicos; a flexibilização não significa dispensa geral das obrigações fiscais.",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "pgdas-receitas-anteriores-2026-12-03",
+      "title": "Receita disponibiliza módulo de receitas anteriores do PGDAS-D",
+      "source": "Receita Federal",
+      "published": "2026-12-03",
+      "category": "Impostos",
+      "summary": "O módulo disponibilizado no Portal do Simples Nacional reúne informações de receita bruta e folha de salários anteriores à opção pelo regime para auxiliar no cálculo da alíquota efetiva.",
+      "impact": "Empresas que ingressarão no regime em 2027 podem conferir os dados pré-preenchidos com a contabilidade, evitando inconsistências no cálculo tributário e nos emissores.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "pnct-2027-2026-12-02",
       "title": "Receita e CGIBS regulamentam programa de conformidade tributária para 2027",
@@ -139,30 +163,6 @@
       "summary": "A Receita divulgou a Resolução CGSN 196, que atualiza tabelas, reconhecimento de receitas e procedimentos de transição para IBS e CBS, incluindo tratamento dos valores pendentes de recebimento no regime de caixa de 2026.",
       "impact": "Empresas optantes pelo Simples devem revisar a conciliação entre faturamento, recebimentos e apuração com a contabilidade.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "rf-cbs-ibs-orientacao-2026-11-19",
-      "title": "Receita e CFC orientam contadores sobre destaque de CBS/IBS em documentos fiscais",
-      "source": "Receita Federal",
-      "published": "2026-11-19",
-      "category": "Impostos",
-      "summary": "A Receita identificou mais de 25 mil profissionais contábeis responsáveis por cerca de 72 mil empresas com indícios de ausência ou destaque parcial de CBS/IBS em DF-e, para ações preventivas de orientação.",
-      "impact": "Revisar parametrização dos emissores e campos CBS/IBS com a contabilidade. A seleção é orientativa e não comprova descumprimento de obrigação.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-cgibs-e-cfc-vao-orientar-mais-de-25-mil-profissionais-da-contabilidade-sobre-destaque-de-cbs-ibs-em-documentos-fiscais",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "rf-cgibs-conformidade-2026-11-19",
-      "title": "Receita e Comitê Gestor do IBS alinham implantação e suporte da Reforma Tributária",
-      "source": "Ministério da Fazenda",
-      "published": "2026-11-19",
-      "category": "Impostos",
-      "summary": "Em reunião realizada em 18 de novembro, Receita Federal e Comitê Gestor do IBS reforçaram a coordenação dos sistemas e processos da reforma, além de orientações e canais de suporte aos contribuintes.",
-      "impact": "Acompanhar os manuais, perguntas e respostas e canais oficiais durante a transição; a reunião não criou, por si só, nova obrigação fiscal.",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-federal-e-comite-gestor-do-ibs-alinham-implementacao-da-reforma-tributaria-e-reforcam-compromisso-com-a-conformidade",
       "image": "",
       "verified": true
     }
