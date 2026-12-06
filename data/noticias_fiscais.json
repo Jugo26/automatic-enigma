@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-05",
+  "researched_at": "2026-12-06",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -67,6 +67,18 @@
       "summary": "A Receita Federal anunciou alterações regulamentares publicadas em 2 de dezembro, identificadas como Decreto nº 13.194 e Resolução CGIBS nº 23, destinadas a esclarecer procedimentos e apoiar a implantação dos sistemas tributários.",
       "impact": "Revisar a documentação regulamentar atualizada com as equipes fiscais e de TI antes de modificar parâmetros de apuração e emissão.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria/",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "cte-nt-2026-12-02",
+      "title": "CT-e recebe novas versões das notas técnicas de valor líquido e Simples Nacional",
+      "source": "Portal CT-e / SVRS / CGIBS",
+      "published": "2026-12-02",
+      "category": "Emissão",
+      "summary": "O Ato Técnico Conjunto nº 13/2026 aprovou as notas técnicas 2026.004 v1.02 e 2026.005 v1.01 do CT-e. A documentação trata do valor líquido da prestação, composição dos totais e campos de IBS e CBS para o Simples Nacional.",
+      "impact": "Transportadoras e fornecedores de software podem revisar os cálculos e testar os leiautes atualizados, observando as datas específicas de implantação e validação.",
+      "url": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
       "image": "",
       "verified": true
     },
@@ -151,18 +163,6 @@
       "summary": "A lei publicada em 24 de novembro autoriza restrições à compensação cruzada de tributos federais sob condições fiscais específicas, com percentuais a definir pelo Executivo. A compensação de créditos de PIS/Cofins com débitos de CBS está excluída dessa restrição.",
       "impact": "Áreas fiscais e financeiras devem acompanhar eventual regulamentação e avaliar cenários de caixa; a autorização legal não implica bloqueio automático de créditos.",
       "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-239-24-novembro-2026-800224-publicacaooriginal-182117-pl.html",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "cgsn-196-2026-11-24",
-      "title": "Resolução CGSN 196 atualiza regras do Simples Nacional para a transição tributária",
-      "source": "Receita Federal",
-      "published": "2026-11-24",
-      "category": "Impostos",
-      "summary": "A Receita divulgou a Resolução CGSN 196, que atualiza tabelas, reconhecimento de receitas e procedimentos de transição para IBS e CBS, incluindo tratamento dos valores pendentes de recebimento no regime de caixa de 2026.",
-      "impact": "Empresas optantes pelo Simples devem revisar a conciliação entre faturamento, recebimentos e apuração com a contabilidade.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria",
       "image": "",
       "verified": true
     }
