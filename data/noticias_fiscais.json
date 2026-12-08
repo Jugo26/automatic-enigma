@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-06",
+  "researched_at": "2026-12-08",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -22,6 +22,18 @@
     "Prefeitura de São Paulo / Nota Fiscal Paulistana"
   ],
   "articles": [
+    {
+      "id": "nfse-novo-modelo-2026-12-07",
+      "title": "NFS-e nacional: cronograma atualizado prevê novos leiautes em produção em 8 de dezembro",
+      "source": "Receita Federal / Portal Nacional da NFS-e",
+      "published": "2026-12-07",
+      "category": "Emissão",
+      "summary": "A Receita divulgou o novo modelo com campos para locações e operações condominiais. O cronograma técnico atualizado na noite de 7 de dezembro indica entrada dos releases 1 a 3 em produção em 8 de dezembro e do release 4 em 24 de dezembro.",
+      "impact": "Conferir a compatibilidade dos emissores próprios com os novos leiautes e a calculadora de tributos. O cronograma técnico indica 8 de dezembro, embora a notícia da Receita mencione dia 7; não presumir implantação concluída.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "nfe-flexibilizacao-2026-12-04",
       "title": "Receita detalha flexibilização técnica da NF-e na reforma tributária",
@@ -151,18 +163,6 @@
       "summary": "O Comitê Gestor disponibilizou em homologação o segundo pacote da NT 009 v1.01, com novos campos e validações de IBS/CBS e ajustes relativos a comércio exterior e retenção de ISSQN.",
       "impact": "Equipes fiscais e de TI podem testar a compatibilidade dos emissores antes da implantação em produção. A liberação em homologação não cria obrigação imediata.",
       "url": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "lc239-compensacao-2026-11-24",
-      "title": "LC 239/2026 autoriza limites condicionais à compensação de tributos federais",
-      "source": "Câmara dos Deputados / Ministério do Planejamento",
-      "published": "2026-11-24",
-      "category": "Impostos",
-      "summary": "A lei publicada em 24 de novembro autoriza restrições à compensação cruzada de tributos federais sob condições fiscais específicas, com percentuais a definir pelo Executivo. A compensação de créditos de PIS/Cofins com débitos de CBS está excluída dessa restrição.",
-      "impact": "Áreas fiscais e financeiras devem acompanhar eventual regulamentação e avaliar cenários de caixa; a autorização legal não implica bloqueio automático de créditos.",
-      "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-239-24-novembro-2026-800224-publicacaooriginal-182117-pl.html",
       "image": "",
       "verified": true
     }
