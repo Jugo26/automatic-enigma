@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-08",
+  "researched_at": "2026-12-09",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -19,9 +19,37 @@
     "Automotive Business",
     "Instituição Fiscal Independente / Senado",
     "UOL / Bright Consulting",
-    "Prefeitura de São Paulo / Nota Fiscal Paulistana"
+    "Prefeitura de São Paulo / Nota Fiscal Paulistana",
+    "Agência Senado",
+    "JOTA",
+    "Contábeis",
+    "Fenacon"
   ],
   "articles": [
+    {
+      "id": "cbs-cae-adiamento-2026-12-08",
+      "title": "CAE adia apresentação do relatório sobre a alíquota da CBS",
+      "source": "Agência Senado",
+      "published": "2026-12-08",
+      "category": "Impostos",
+      "summary": "A comissão adiou de 8 para 9 de dezembro a apresentação do relatório sobre a proposta de alíquota da CBS, em meio a discussões com o Ministério da Fazenda.",
+      "impact": "Acompanhar a deliberação antes de consolidar projeções tributárias para 2027. O adiamento não define uma nova alíquota.",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "consulta-ir-dividendos-2026-12-08",
+      "title": "Receita prorroga consulta pública sobre altas rendas e dividendos",
+      "source": "Receita Federal",
+      "published": "2026-12-08",
+      "category": "Impostos",
+      "summary": "A Receita anunciou a extensão até 13 de dezembro do prazo para contribuições à minuta de regulamentação da tributação das altas rendas e dos lucros e dividendos.",
+      "impact": "Empresas e profissionais contábeis podem avaliar a minuta e encaminhar sugestões. A prorrogação da consulta não altera por si só as regras tributárias vigentes.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "nfse-novo-modelo-2026-12-07",
       "title": "NFS-e nacional: cronograma atualizado prevê novos leiautes em produção em 8 de dezembro",
@@ -139,30 +167,6 @@
       "summary": "CNT, CNC e CNA solicitaram ao STF o adiamento da cobrança efetiva dos novos tributos prevista para 2027, alegando insuficiência de tempo para adaptação dos sistemas.",
       "impact": "Acompanhar o andamento judicial e manter o planejamento de implantação. O pedido não equivale a uma decisão judicial nem altera por si só o cronograma oficial.",
       "url": "https://www1.folha.uol.com.br/mercado/2026/11/confederacoes-empresariais-pedem-ao-stf-o-adiamento-da-reforma-tributaria.shtml",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "ifi-estudo-cbs-2026-11-26",
-      "title": "IFI entrega estudo com cenários para a alíquota da CBS",
-      "source": "Instituição Fiscal Independente / Senado",
-      "published": "2026-11-26",
-      "category": "Impostos",
-      "summary": "A IFI publicou nota técnica com exercícios sobre as premissas do cálculo da CBS pelo TCU e entregou o estudo à assessoria do relator no Senado. Os cenários são subsídios à definição do percentual, não novas alíquotas vigentes.",
-      "impact": "Acompanhar a definição legislativa antes de fechar projeções de preços e tributos para 2027.",
-      "url": "https://www12.senado.leg.br/ifi/noticias/ifi-realiza-exercicios-sobre-aliquota-da-cbs-com-base-no-calculo-do-tcu-1",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "nfse-nt009-release2-2026-11-25",
-      "title": "NFS-e libera Release 2 da Nota Técnica 009 para testes",
-      "source": "Portal Nacional da NFS-e",
-      "published": "2026-11-25",
-      "category": "Emissão",
-      "summary": "O Comitê Gestor disponibilizou em homologação o segundo pacote da NT 009 v1.01, com novos campos e validações de IBS/CBS e ajustes relativos a comércio exterior e retenção de ISSQN.",
-      "impact": "Equipes fiscais e de TI podem testar a compatibilidade dos emissores antes da implantação em produção. A liberação em homologação não cria obrigação imediata.",
-      "url": "https://www.gov.br/nfse/pt-br/noticias/cgnfs-e-informa-disponibilizado-no-ambiente-de-testes-o-release-2-das-evolucoes-da-nota-tecnica-009",
       "image": "",
       "verified": true
     }
