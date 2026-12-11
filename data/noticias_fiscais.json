@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-09",
+  "researched_at": "2026-12-11",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -26,6 +26,30 @@
     "Fenacon"
   ],
   "articles": [
+    {
+      "id": "anfavea-producao-novembro-2026",
+      "title": "Produção de veículos cresce 7,7% no ano, puxada por kits importados",
+      "source": "Anfavea",
+      "published": "2026-12-09",
+      "category": "Montadoras",
+      "summary": "A Anfavea informou produção de 2,65 milhões de veículos entre janeiro e novembro, alta de 7,7%. A montagem de kits importados CKD/SKD respondeu por 90% do aumento.",
+      "impact": "Acompanhar os volumes de produção e a composição dos fluxos logísticos; o crescimento não implica aumento equivalente nos fretes contratados.",
+      "url": "https://anfavea.com.br/site/imprensa-noticia/producao-de-veiculos-cresce-77-no-acumulado-do-ano-mas-90-desse-avanco-vem-da-montagem-de-kits-ckd-skd-importados/",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "cbs-plenario-2026-12-09",
+      "title": "Senado aprova alíquota de referência da CBS de 10,5% para 2027",
+      "source": "Agência Senado",
+      "published": "2026-12-09",
+      "category": "Impostos",
+      "summary": "O Plenário aprovou o PRS 76/2026 em 9 de dezembro. Na data da notícia, o texto seguia para promulgação. O percentual de referência não equivale à cobrança de todas as operações.",
+      "impact": "Atualizar cenários de custos e faturamento, observando a publicação da resolução e os tratamentos tributários aplicáveis antes de alterar parâmetros definitivos.",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "cbs-cae-adiamento-2026-12-08",
       "title": "CAE adia apresentação do relatório sobre a alíquota da CBS",
@@ -143,30 +167,6 @@
       "summary": "A documentação técnica registra a disponibilização em produção restrita da tabela cIndOp versão 1.03.00 em 27 de novembro, como parte das evoluções do Release 3.",
       "impact": "Equipes de TI podem testar a classificação das operações e a integração com a calculadora; a disponibilização em testes não equivale à implantação em produção.",
       "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "iss-sp-guia-2026-11-27",
-      "title": "Prefeitura de São Paulo orienta emissão de guia de ISS para empresas acima do sublimite do Simples",
-      "source": "Prefeitura de São Paulo / Nota Fiscal Paulistana",
-      "published": "2026-11-27",
-      "category": "Impostos",
-      "summary": "Comunicado municipal informa que a guia de ISS próprio para prestadores acima do sublimite, referente a serviços desde novembro, estará disponível no Portal Fique em Dia a partir de 1º de dezembro.",
-      "impact": "Prestadores paulistanos abrangidos devem revisar o fluxo de recolhimento e utilizar o canal indicado pela prefeitura.",
-      "url": "https://notadomilhao.sf.prefeitura.sp.gov.br/noticias/emissao-de-guia-de-recolhimento-do-iss-pelos-prestadores-de-servicos-que-ultrapassaram-o-sublimite-do-simples-nacional/",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "stf-pedido-adiamento-reforma-2026-11-26",
-      "title": "Entidades do transporte, comércio e agro pedem adiamento da reforma ao STF",
-      "source": "Folha de S.Paulo",
-      "published": "2026-11-26",
-      "category": "Impostos",
-      "summary": "CNT, CNC e CNA solicitaram ao STF o adiamento da cobrança efetiva dos novos tributos prevista para 2027, alegando insuficiência de tempo para adaptação dos sistemas.",
-      "impact": "Acompanhar o andamento judicial e manter o planejamento de implantação. O pedido não equivale a uma decisão judicial nem altera por si só o cronograma oficial.",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/11/confederacoes-empresariais-pedem-ao-stf-o-adiamento-da-reforma-tributaria.shtml",
       "image": "",
       "verified": true
     }
