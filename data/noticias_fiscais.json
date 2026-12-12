@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-11",
+  "researched_at": "2026-12-12",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -26,6 +26,30 @@
     "Fenacon"
   ],
   "articles": [
+    {
+      "id": "cbs-apis-darf-2026-12-11",
+      "title": "Receita libera APIs para emissão de DARF na apuração assistida da CBS",
+      "source": "Receita Federal",
+      "published": "2026-12-11",
+      "category": "Impostos",
+      "summary": "A Receita disponibilizou serviços de emissão de DARF para pagamento como contribuinte e recolhimento como adquirente nos ambientes de produção restrita e beta, além de atualizar a documentação de integração.",
+      "impact": "Equipes fiscais e de TI podem testar a geração de DARF e adaptar o leiaute de entrada de dados; a liberação não constitui nova obrigação de pagamento.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "cbs-fechamento-beta-2026-12-11",
+      "title": "Receita anuncia fechamento do ambiente beta da CBS em 14 de dezembro",
+      "source": "Receita Federal",
+      "published": "2026-12-11",
+      "category": "Impostos",
+      "summary": "A Receita anunciou o fechamento do ambiente beta a partir de 14 de dezembro para preparar a operação de 2027. O ambiente de produção restrita (piloto) permanecerá disponível para testes.",
+      "impact": "Planejar os testes de integração no ambiente piloto e considerar que as atualizações do beta não ficarão visíveis às empresas até a virada do ano.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao/",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "anfavea-producao-novembro-2026",
       "title": "Produção de veículos cresce 7,7% no ano, puxada por kits importados",
@@ -143,30 +167,6 @@
       "summary": "O Ato Técnico Conjunto nº 13/2026 aprovou as notas técnicas 2026.004 v1.02 e 2026.005 v1.01 do CT-e. A documentação trata do valor líquido da prestação, composição dos totais e campos de IBS e CBS para o Simples Nacional.",
       "impact": "Transportadoras e fornecedores de software podem revisar os cálculos e testar os leiautes atualizados, observando as datas específicas de implantação e validação.",
       "url": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "mercado-veiculos-novembro-2026",
-      "title": "Emplacamentos de veículos leves crescem 15,6% em novembro",
-      "source": "UOL / Bright Consulting",
-      "published": "2026-12-01",
-      "category": "Montadoras",
-      "summary": "Segundo levantamento da Bright Consulting divulgado pelo UOL, novembro registrou 262.906 emplacamentos de automóveis e comerciais leves, 3,5% acima de outubro e 15,6% acima de novembro de 2025.",
-      "impact": "Indicador para acompanhar a demanda potencial de distribuição de veículos; emplacamentos não equivalem a volumes de frete contratados.",
-      "url": "https://www.uol.com.br/carros/noticias/redacao/2026/12/01/fiat-strada-completa-15-meses-seguidos-como-carro-mais-vendido-do-brasil.htm",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "nfse-calculadora-2026-11-27",
-      "title": "NFS-e disponibiliza nova tabela de operações na calculadora de tributos em testes",
-      "source": "Portal Nacional da NFS-e",
-      "published": "2026-11-27",
-      "category": "Emissão",
-      "summary": "A documentação técnica registra a disponibilização em produção restrita da tabela cIndOp versão 1.03.00 em 27 de novembro, como parte das evoluções do Release 3.",
-      "impact": "Equipes de TI podem testar a classificação das operações e a integração com a calculadora; a disponibilização em testes não equivale à implantação em produção.",
-      "url": "https://www.gov.br/nfse/pt-br/biblioteca/documentacao-tecnica/atualizacoes-e-implantacoes/cronograma-das-releases-da-nota-tecnica-009",
       "image": "",
       "verified": true
     }
