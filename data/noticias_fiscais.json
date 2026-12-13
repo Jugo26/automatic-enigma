@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-12",
+  "researched_at": "2026-12-13",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -47,6 +47,18 @@
       "summary": "A Receita anunciou o fechamento do ambiente beta a partir de 14 de dezembro para preparar a operação de 2027. O ambiente de produção restrita (piloto) permanecerá disponível para testes.",
       "impact": "Planejar os testes de integração no ambiente piloto e considerar que as atualizações do beta não ficarão visíveis às empresas até a virada do ano.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao/",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "pl-6155-ajuste-fiscal-2026-12-11",
+      "title": "Projeto de ajuste fiscal com regras para o Imposto Seletivo segue à sanção",
+      "source": "Agência Senado / Senado Federal",
+      "published": "2026-12-11",
+      "category": "Impostos",
+      "summary": "O PL 6.155/2026 foi encaminhado à sanção em 11 de dezembro. A tramitação oficial registra propostas de regras para o Imposto Seletivo, inclusive sobre veículos automotores, além de tributação de grandes plataformas digitais e mudanças na tributação de bancos e investimentos.",
+      "impact": "Montadoras e equipes fiscais podem acompanhar o texto final e avaliar cenários de tributação de veículos. A aprovação legislativa não autoriza alterar alíquotas ou parâmetros de emissão antes da confirmação da norma aplicável.",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
       "image": "",
       "verified": true
     },
@@ -155,18 +167,6 @@
       "summary": "A Receita Federal anunciou alterações regulamentares publicadas em 2 de dezembro, identificadas como Decreto nº 13.194 e Resolução CGIBS nº 23, destinadas a esclarecer procedimentos e apoiar a implantação dos sistemas tributários.",
       "impact": "Revisar a documentação regulamentar atualizada com as equipes fiscais e de TI antes de modificar parâmetros de apuração e emissão.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria/",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "cte-nt-2026-12-02",
-      "title": "CT-e recebe novas versões das notas técnicas de valor líquido e Simples Nacional",
-      "source": "Portal CT-e / SVRS / CGIBS",
-      "published": "2026-12-02",
-      "category": "Emissão",
-      "summary": "O Ato Técnico Conjunto nº 13/2026 aprovou as notas técnicas 2026.004 v1.02 e 2026.005 v1.01 do CT-e. A documentação trata do valor líquido da prestação, composição dos totais e campos de IBS e CBS para o Simples Nacional.",
-      "impact": "Transportadoras e fornecedores de software podem revisar os cálculos e testar os leiautes atualizados, observando as datas específicas de implantação e validação.",
-      "url": "https://dfe-portal.svrs.rs.gov.br/CTe/Documentos",
       "image": "",
       "verified": true
     }
