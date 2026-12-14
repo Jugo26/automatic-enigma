@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-13",
+  "researched_at": "2026-12-14",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -87,6 +87,18 @@
       "verified": true
     },
     {
+      "id": "nfe-nt-2025-002-v161-2026-12-09",
+      "title": "NF-e e NFC-e: versão 1.61 da NT 2025.002 revisa regras de validação",
+      "source": "Portal Nacional da NF-e / SVRS",
+      "published": "2026-12-09",
+      "category": "Emissão",
+      "summary": "Em 9 de dezembro, Receita Federal e CGIBS divulgaram a versão 1.61 da nota técnica, com ajustes nas validações da versão 1.60. O aviso oficial informa que a divulgação foi antecipada em razão da urgência, antes da publicação do ato técnico conjunto no Diário Oficial.",
+      "impact": "Conferir a versão das regras de validação utilizada pelo ERP e testar a emissão de NF-e e NFC-e. A revisão técnica não representa, por si só, nova obrigação tributária.",
+      "url": "https://www.nfe.fazenda.gov.br/PORTAL/informe.aspx?AspxAutoDetectCookieSupport=1&ehCTG=false",
+      "image": "",
+      "verified": true
+    },
+    {
       "id": "cbs-cae-adiamento-2026-12-08",
       "title": "CAE adia apresentação do relatório sobre a alíquota da CBS",
       "source": "Agência Senado",
@@ -155,18 +167,6 @@
       "summary": "O Ato Conjunto RFB/CGIBS nº 9, publicado em 2 de dezembro, regulamenta o PNCT para 2027. A proteção contra penalidades por divergências interpretativas em obrigações acessórias depende de boa-fé, fundamentação técnica e cumprimento das condições do programa.",
       "impact": "Documentar dúvidas interpretativas, acompanhar comunicações fiscais e corrigir inconsistências nos prazos indicados. Não se trata de anistia geral.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "regulamento-ibs-cbs-2026-12-02",
-      "title": "Fazenda e CGIBS divulgam alterações nos regulamentos do IBS e da CBS",
-      "source": "Receita Federal / CGIBS",
-      "published": "2026-12-02",
-      "category": "Impostos",
-      "summary": "A Receita Federal anunciou alterações regulamentares publicadas em 2 de dezembro, identificadas como Decreto nº 13.194 e Resolução CGIBS nº 23, destinadas a esclarecer procedimentos e apoiar a implantação dos sistemas tributários.",
-      "impact": "Revisar a documentação regulamentar atualizada com as equipes fiscais e de TI antes de modificar parâmetros de apuração e emissão.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria/",
       "image": "",
       "verified": true
     }
