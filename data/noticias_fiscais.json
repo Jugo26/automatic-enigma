@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-14",
+  "researched_at": "2026-12-15",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -23,9 +23,34 @@
     "Agência Senado",
     "JOTA",
     "Contábeis",
-    "Fenacon"
+    "Fenacon",
+    "Sefaz-MT"
   ],
   "articles": [
+    {
+      "id": "dfe-ato-conjunto-12-2026-12-14",
+      "title": "Receita e CGIBS consolidam regras de 18 documentos fiscais eletrônicos",
+      "source": "Receita Federal",
+      "published": "2026-12-14",
+      "category": "Emissão",
+      "summary": "A Receita anunciou a publicação do Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro, que reúne procedimentos de emissão e eventos fiscais de 18 documentos, incluindo NF-e, NFS-e e CT-e, sem alterar alíquotas ou bases de cálculo.",
+      "impact": "Revisar os procedimentos fiscais aplicáveis às operações da empresa e acompanhar a adequação dos sistemas, sem presumir necessidade de refazer integrações já desenvolvidas.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "dfe-producao-2026-12-14",
+      "title": "Sefaz-MT confirma entrada em produção de atualizações de documentos fiscais",
+      "source": "Sefaz-MT / SVRS",
+      "published": "2026-12-14",
+      "category": "Emissão",
+      "summary": "A Sefaz-MT informou a entrada em produção em 14 de dezembro de atualizações de leiautes e validações de NF-e, NFC-e, CT-e e outros documentos, em linha com o cronograma divulgado pela SVRS. Os cronogramas específicos de preenchimento permanecem aplicáveis.",
+      "impact": "Testar os emissores em produção e acompanhar rejeições relacionadas às novas versões, especialmente no faturamento de transportes.",
+      "url": "https://www.sinfra.mt.gov.br/web/sefaz/w/atualiza%C3%A7%C3%B5es-nos-documentos-fiscais-eletr%C3%B4nicos-entram-em-vigor-nesta-segunda-feira-14-",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "cbs-apis-darf-2026-12-11",
       "title": "Receita libera APIs para emissão de DARF na apuração assistida da CBS",
@@ -143,30 +168,6 @@
       "summary": "Comunicado de 4 de dezembro explica que a atualização da NT 2025.002 prioriza ajustes operacionais e flexibilizações iniciais para reduzir rejeições indevidas durante a adaptação dos sistemas.",
       "impact": "Revisar as validações dos emissores e testar os ajustes técnicos; a flexibilização não significa dispensa geral das obrigações fiscais.",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "pgdas-receitas-anteriores-2026-12-03",
-      "title": "Receita disponibiliza módulo de receitas anteriores do PGDAS-D",
-      "source": "Receita Federal",
-      "published": "2026-12-03",
-      "category": "Impostos",
-      "summary": "O módulo disponibilizado no Portal do Simples Nacional reúne informações de receita bruta e folha de salários anteriores à opção pelo regime para auxiliar no cálculo da alíquota efetiva.",
-      "impact": "Empresas que ingressarão no regime em 2027 podem conferir os dados pré-preenchidos com a contabilidade, evitando inconsistências no cálculo tributário e nos emissores.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/modulo-de-receitas-anteriores-do-pgdas-d-entra-em-producao",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "pnct-2027-2026-12-02",
-      "title": "Receita e CGIBS regulamentam programa de conformidade tributária para 2027",
-      "source": "Receita Federal / CGIBS",
-      "published": "2026-12-02",
-      "category": "Impostos",
-      "summary": "O Ato Conjunto RFB/CGIBS nº 9, publicado em 2 de dezembro, regulamenta o PNCT para 2027. A proteção contra penalidades por divergências interpretativas em obrigações acessórias depende de boa-fé, fundamentação técnica e cumprimento das condições do programa.",
-      "impact": "Documentar dúvidas interpretativas, acompanhar comunicações fiscais e corrigir inconsistências nos prazos indicados. Não se trata de anistia geral.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/",
       "image": "",
       "verified": true
     }
