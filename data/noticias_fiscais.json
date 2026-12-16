@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-15",
+  "researched_at": "2026-12-16",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -27,6 +27,18 @@
     "Sefaz-MT"
   ],
   "articles": [
+    {
+      "id": "pgdas-api-2026-12-15",
+      "title": "Receita divulga documentação da nova API do PGDAS-D",
+      "source": "Receita Federal",
+      "published": "2026-12-15",
+      "category": "Impostos",
+      "summary": "A Receita divulgou a documentação da nova API do PGDAS-D, com disponibilidade anunciada para 1º de fevereiro de 2027, para declarações referentes a janeiro de 2027.",
+      "impact": "Equipes contábeis e fornecedores de software podem preparar as integrações para o novo serviço do Simples Nacional.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "dfe-ato-conjunto-12-2026-12-14",
       "title": "Receita e CGIBS consolidam regras de 18 documentos fiscais eletrônicos",
@@ -156,18 +168,6 @@
       "summary": "A Receita divulgou o novo modelo com campos para locações e operações condominiais. O cronograma técnico atualizado na noite de 7 de dezembro indica entrada dos releases 1 a 3 em produção em 8 de dezembro e do release 4 em 24 de dezembro.",
       "impact": "Conferir a compatibilidade dos emissores próprios com os novos leiautes e a calculadora de tributos. O cronograma técnico indica 8 de dezembro, embora a notícia da Receita mencione dia 7; não presumir implantação concluída.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "nfe-flexibilizacao-2026-12-04",
-      "title": "Receita detalha flexibilização técnica da NF-e na reforma tributária",
-      "source": "Ministério da Fazenda",
-      "published": "2026-12-04",
-      "category": "Emissão",
-      "summary": "Comunicado de 4 de dezembro explica que a atualização da NT 2025.002 prioriza ajustes operacionais e flexibilizações iniciais para reduzir rejeições indevidas durante a adaptação dos sistemas.",
-      "impact": "Revisar as validações dos emissores e testar os ajustes técnicos; a flexibilização não significa dispensa geral das obrigações fiscais.",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/nota-tecnica-da-receita-amplia-flexibilidade-para-implementacao-da-reforma-tributaria",
       "image": "",
       "verified": true
     }
