@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-16",
+  "researched_at": "2026-12-17",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -24,9 +24,22 @@
     "JOTA",
     "Contábeis",
     "Fenacon",
-    "Sefaz-MT"
+    "Sefaz-MT",
+    "CGIBS"
   ],
   "articles": [
+    {
+      "id": "cbs-ibs-prazos-2026-12-16",
+      "title": "Receita e CGIBS ampliam prazo para pagamento definitivo de CBS e IBS em 2027",
+      "source": "Ministério da Fazenda / CGIBS",
+      "published": "2026-12-16",
+      "category": "Impostos",
+      "summary": "O Ato Conjunto RFB/CGIBS nº 15/2026, publicado no DOU em 15 de dezembro, estabelece regime transitório para as apurações de janeiro a outubro de 2027, com prazos ampliados para o saldo definitivo e recolhimento estimado conforme as condições do ato. Não altera alíquotas nem abrange a importação de bens materiais.",
+      "impact": "Revisar o calendário de pagamentos e as projeções de fluxo de caixa de 2027, sem confundir a extensão do prazo do saldo definitivo com dispensa geral de recolhimento.",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "pgdas-api-2026-12-15",
       "title": "Receita divulga documentação da nova API do PGDAS-D",
@@ -156,18 +169,6 @@
       "summary": "A Receita anunciou a extensão até 13 de dezembro do prazo para contribuições à minuta de regulamentação da tributação das altas rendas e dos lucros e dividendos.",
       "impact": "Empresas e profissionais contábeis podem avaliar a minuta e encaminhar sugestões. A prorrogação da consulta não altera por si só as regras tributárias vigentes.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "nfse-novo-modelo-2026-12-07",
-      "title": "NFS-e nacional: cronograma atualizado prevê novos leiautes em produção em 8 de dezembro",
-      "source": "Receita Federal / Portal Nacional da NFS-e",
-      "published": "2026-12-07",
-      "category": "Emissão",
-      "summary": "A Receita divulgou o novo modelo com campos para locações e operações condominiais. O cronograma técnico atualizado na noite de 7 de dezembro indica entrada dos releases 1 a 3 em produção em 8 de dezembro e do release 4 em 24 de dezembro.",
-      "impact": "Conferir a compatibilidade dos emissores próprios com os novos leiautes e a calculadora de tributos. O cronograma técnico indica 8 de dezembro, embora a notícia da Receita mencione dia 7; não presumir implantação concluída.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/nota-fiscal-de-servico-nacional-ganha-novo-modelo-em-dezembro-com-regras-da-reforma-tributaria",
       "image": "",
       "verified": true
     }
