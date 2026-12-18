@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-17",
+  "researched_at": "2026-12-18",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -25,9 +25,48 @@
     "Contábeis",
     "Fenacon",
     "Sefaz-MT",
-    "CGIBS"
+    "CGIBS",
+    "STF",
+    "InfoMoney",
+    "Estadão Conteúdo"
   ],
   "articles": [
+    {
+      "id": "stf-reforma-maioria-2026-12-17",
+      "title": "STF forma maioria contra adiamento da reforma tributária",
+      "source": "JOTA / STF",
+      "published": "2026-12-17",
+      "category": "Impostos",
+      "summary": "Em 17 de dezembro, seis ministros votaram pela manutenção da decisão cautelar de Dias Toffoli nas ADIs 8053 e 8071. O julgamento virtual ainda estava em andamento, com encerramento previsto para 18 de dezembro. A decisão não cria nova alíquota.",
+      "impact": "Manter os preparativos fiscais para janeiro de 2027 e acompanhar o encerramento do julgamento, sem presumir adiamento.",
+      "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "jetour-emplacamentos-2026-12-17",
+      "title": "Jetour alcança 10 mil emplacamentos e planeja produção nacional em 2027",
+      "source": "Automotive Business",
+      "published": "2026-12-17",
+      "category": "Montadoras",
+      "summary": "A marca informou 10 mil emplacamentos no Brasil em nove meses e planos de produzir os SUVs T1 e T2 no Rio de Janeiro em 2027. Os investimentos anunciados totalizam R$ 800 milhões, incluindo pesquisa e desenvolvimento.",
+      "impact": "Acompanhar a implantação da fábrica e a expansão da rede para avaliar oportunidades de transporte de veículos, sem pressupor contratos ou volumes futuros.",
+      "url": "https://www.automotivebusiness.com.br/noticias/jetour-chega-a-10-mil-veiculos-emplacados-no-brasil",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "sindipecas-barreiras-2026-12-17",
+      "title": "Sindipeças apresenta propostas de proteção comercial à indústria automotiva",
+      "source": "AutoData",
+      "published": "2026-12-17",
+      "category": "Montadoras",
+      "summary": "Segundo AutoData, o plano apresentado pelo Sindipeças ao governo reúne 41 propostas de desenvolvimento e inclui pedidos de tarifas maiores e exigências de nacionalização diante da concorrência de importados chineses. São reivindicações setoriais, não medidas aprovadas.",
+      "impact": "Acompanhar eventual evolução das propostas e seus possíveis efeitos sobre a composição dos fluxos de importação e produção nacional.",
+      "url": "https://www.autodata.com.br/noticias/2026/12/17/ano-termina-com-pedido-de-socorro-da-industria/143085/",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "cbs-ibs-prazos-2026-12-16",
       "title": "Receita e CGIBS ampliam prazo para pagamento definitivo de CBS e IBS em 2027",
@@ -133,42 +172,6 @@
       "summary": "O Plenário aprovou o PRS 76/2026 em 9 de dezembro. Na data da notícia, o texto seguia para promulgação. O percentual de referência não equivale à cobrança de todas as operações.",
       "impact": "Atualizar cenários de custos e faturamento, observando a publicação da resolução e os tratamentos tributários aplicáveis antes de alterar parâmetros definitivos.",
       "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "nfe-nt-2025-002-v161-2026-12-09",
-      "title": "NF-e e NFC-e: versão 1.61 da NT 2025.002 revisa regras de validação",
-      "source": "Portal Nacional da NF-e / SVRS",
-      "published": "2026-12-09",
-      "category": "Emissão",
-      "summary": "Em 9 de dezembro, Receita Federal e CGIBS divulgaram a versão 1.61 da nota técnica, com ajustes nas validações da versão 1.60. O aviso oficial informa que a divulgação foi antecipada em razão da urgência, antes da publicação do ato técnico conjunto no Diário Oficial.",
-      "impact": "Conferir a versão das regras de validação utilizada pelo ERP e testar a emissão de NF-e e NFC-e. A revisão técnica não representa, por si só, nova obrigação tributária.",
-      "url": "https://www.nfe.fazenda.gov.br/PORTAL/informe.aspx?AspxAutoDetectCookieSupport=1&ehCTG=false",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "cbs-cae-adiamento-2026-12-08",
-      "title": "CAE adia apresentação do relatório sobre a alíquota da CBS",
-      "source": "Agência Senado",
-      "published": "2026-12-08",
-      "category": "Impostos",
-      "summary": "A comissão adiou de 8 para 9 de dezembro a apresentação do relatório sobre a proposta de alíquota da CBS, em meio a discussões com o Ministério da Fazenda.",
-      "impact": "Acompanhar a deliberação antes de consolidar projeções tributárias para 2027. O adiamento não define uma nova alíquota.",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/reforma-tributaria-cae-adia-analise-da-aliquota-da-cbs-para-quarta",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "consulta-ir-dividendos-2026-12-08",
-      "title": "Receita prorroga consulta pública sobre altas rendas e dividendos",
-      "source": "Receita Federal",
-      "published": "2026-12-08",
-      "category": "Impostos",
-      "summary": "A Receita anunciou a extensão até 13 de dezembro do prazo para contribuições à minuta de regulamentação da tributação das altas rendas e dos lucros e dividendos.",
-      "impact": "Empresas e profissionais contábeis podem avaliar a minuta e encaminhar sugestões. A prorrogação da consulta não altera por si só as regras tributárias vigentes.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-prorroga-prazo-da-consulta-publica-sobre-a-regulamentacao-da-tributacao-das-altas-rendas-e-dos-lucros-e-dividendos",
       "image": "",
       "verified": true
     }
