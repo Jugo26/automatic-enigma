@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-18",
+  "researched_at": "2026-12-19",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -31,6 +31,18 @@
     "Estadão Conteúdo"
   ],
   "articles": [
+    {
+      "id": "stf-reforma-referendo-2026-12-18",
+      "title": "STF conclui julgamento cautelar e mantém cronograma da reforma tributária",
+      "source": "Agência Brasil / STF",
+      "published": "2026-12-18",
+      "category": "Impostos",
+      "summary": "Em 18 de dezembro, o plenário virtual concluiu por 7 votos a 3 o julgamento dos pedidos de adiamento, mantendo a decisão cautelar do relator. O mérito das ações ainda será analisado.",
+      "impact": "Manter os preparativos para janeiro de 2027, sem contar com adiamento geral.",
+      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "stf-reforma-maioria-2026-12-17",
       "title": "STF forma maioria contra adiamento da reforma tributária",
@@ -116,6 +128,18 @@
       "verified": true
     },
     {
+      "id": "cbs-creditos-pis-cofins-2026-12-14",
+      "title": "Receita regulamenta aproveitamento de créditos de PIS/Cofins na CBS",
+      "source": "Receita Federal / JOTA",
+      "published": "2026-12-14",
+      "category": "Impostos",
+      "summary": "A Receita divulgou a IN RFB 2.355/2026, que disciplina o Pedido de Utilização de Créditos (PUC) para compensar débitos próprios da CBS com saldos elegíveis de PIS/Pasep e Cofins disponíveis em 31 de dezembro de 2026. O procedimento utiliza o PER/DCOMP e depende de deferimento.",
+      "impact": "Conferir os saldos registrados na EFD-Contribuições e planejar o aproveitamento dos créditos no fluxo de caixa de 2027.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
+      "image": "",
+      "verified": true
+    },
+    {
       "id": "cbs-apis-darf-2026-12-11",
       "title": "Receita libera APIs para emissão de DARF na apuração assistida da CBS",
       "source": "Receita Federal",
@@ -148,30 +172,6 @@
       "summary": "O PL 6.155/2026 foi encaminhado à sanção em 11 de dezembro. A tramitação oficial registra propostas de regras para o Imposto Seletivo, inclusive sobre veículos automotores, além de tributação de grandes plataformas digitais e mudanças na tributação de bancos e investimentos.",
       "impact": "Montadoras e equipes fiscais podem acompanhar o texto final e avaliar cenários de tributação de veículos. A aprovação legislativa não autoriza alterar alíquotas ou parâmetros de emissão antes da confirmação da norma aplicável.",
       "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "anfavea-producao-novembro-2026",
-      "title": "Produção de veículos cresce 7,7% no ano, puxada por kits importados",
-      "source": "Anfavea",
-      "published": "2026-12-09",
-      "category": "Montadoras",
-      "summary": "A Anfavea informou produção de 2,65 milhões de veículos entre janeiro e novembro, alta de 7,7%. A montagem de kits importados CKD/SKD respondeu por 90% do aumento.",
-      "impact": "Acompanhar os volumes de produção e a composição dos fluxos logísticos; o crescimento não implica aumento equivalente nos fretes contratados.",
-      "url": "https://anfavea.com.br/site/imprensa-noticia/producao-de-veiculos-cresce-77-no-acumulado-do-ano-mas-90-desse-avanco-vem-da-montagem-de-kits-ckd-skd-importados/",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "cbs-plenario-2026-12-09",
-      "title": "Senado aprova alíquota de referência da CBS de 10,5% para 2027",
-      "source": "Agência Senado",
-      "published": "2026-12-09",
-      "category": "Impostos",
-      "summary": "O Plenário aprovou o PRS 76/2026 em 9 de dezembro. Na data da notícia, o texto seguia para promulgação. O percentual de referência não equivale à cobrança de todas as operações.",
-      "impact": "Atualizar cenários de custos e faturamento, observando a publicação da resolução e os tratamentos tributários aplicáveis antes de alterar parâmetros definitivos.",
-      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027",
       "image": "",
       "verified": true
     }
