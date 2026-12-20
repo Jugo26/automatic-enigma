@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-19",
+  "researched_at": "2026-12-20",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -31,6 +31,18 @@
     "Estadão Conteúdo"
   ],
   "articles": [
+    {
+      "id": "reforma-proposta-acordo-2026-12-19",
+      "title": "Fazenda, AGU e CGIBS propõem adiar início da reforma tributária para março",
+      "source": "Ministério da Fazenda / CGIBS / Agência Brasil",
+      "published": "2026-12-19",
+      "category": "Impostos",
+      "summary": "Em nota conjunta de 19 de dezembro, os órgãos anunciaram que pretendem propor ao STF um acordo para estender os testes até 1º de março de 2027. A mudança depende de homologação judicial; até lá, permanece o cronograma de 1º de janeiro de 2027.",
+      "impact": "Manter os preparativos de faturamento e emissão fiscal para janeiro e acompanhar a decisão do STF antes de alterar o calendário de implantação.",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "stf-reforma-referendo-2026-12-18",
       "title": "STF conclui julgamento cautelar e mantém cronograma da reforma tributária",
@@ -160,18 +172,6 @@
       "summary": "A Receita anunciou o fechamento do ambiente beta a partir de 14 de dezembro para preparar a operação de 2027. O ambiente de produção restrita (piloto) permanecerá disponível para testes.",
       "impact": "Planejar os testes de integração no ambiente piloto e considerar que as atualizações do beta não ficarão visíveis às empresas até a virada do ano.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao/",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "pl-6155-ajuste-fiscal-2026-12-11",
-      "title": "Projeto de ajuste fiscal com regras para o Imposto Seletivo segue à sanção",
-      "source": "Agência Senado / Senado Federal",
-      "published": "2026-12-11",
-      "category": "Impostos",
-      "summary": "O PL 6.155/2026 foi encaminhado à sanção em 11 de dezembro. A tramitação oficial registra propostas de regras para o Imposto Seletivo, inclusive sobre veículos automotores, além de tributação de grandes plataformas digitais e mudanças na tributação de bancos e investimentos.",
-      "impact": "Montadoras e equipes fiscais podem acompanhar o texto final e avaliar cenários de tributação de veículos. A aprovação legislativa não autoriza alterar alíquotas ou parâmetros de emissão antes da confirmação da norma aplicável.",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914",
       "image": "",
       "verified": true
     }
