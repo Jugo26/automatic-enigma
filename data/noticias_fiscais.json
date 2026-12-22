@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-20",
+  "researched_at": "2026-12-22",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -28,9 +28,22 @@
     "CGIBS",
     "STF",
     "InfoMoney",
-    "Estadão Conteúdo"
+    "Estadão Conteúdo",
+    "AGU"
   ],
   "articles": [
+    {
+      "id": "stf-reforma-homologacao-2026-12-21",
+      "title": "Toffoli homologa acordo que adia cobrança dos novos tributos para março de 2027",
+      "source": "AGU / STF / Agência Brasil",
+      "published": "2026-12-21",
+      "category": "Impostos",
+      "summary": "Em 21 de dezembro, Dias Toffoli homologou o acordo nas ADIs 8053 e 8071, com eficácia imediata e sujeito a referendo do plenário. A cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo foi postergada para 1º de março de 2027, mantendo-se até então o regime tributário de 31 de dezembro de 2026.",
+      "impact": "Reavaliar o calendário de faturamento e apuração para janeiro e fevereiro, mantendo os testes e acompanhando o julgamento do plenário. Não presumir dispensa de obrigações acessórias.",
+      "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/ministro-toffoli-homologa-acordo-e-adia-inicio-da-reforma-tributaria-1",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "reforma-proposta-acordo-2026-12-19",
       "title": "Fazenda, AGU e CGIBS propõem adiar início da reforma tributária para março",
@@ -52,6 +65,18 @@
       "summary": "Em 18 de dezembro, o plenário virtual concluiu por 7 votos a 3 o julgamento dos pedidos de adiamento, mantendo a decisão cautelar do relator. O mérito das ações ainda será analisado.",
       "impact": "Manter os preparativos para janeiro de 2027, sem contar com adiamento geral.",
       "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "nfse-digi-nt011-2026-12-18",
+      "title": "NFS-e Nacional publica primeiro leiaute para plataformas e serviços digitais",
+      "source": "Portal Nacional da NFS-e",
+      "published": "2026-12-18",
+      "category": "Emissão",
+      "summary": "A Nota Técnica 011/2026, versão 1.00, apresenta o modelo NFS-e Digi e a tecnologia de Reporte de Operação de Consumo (ReOps), destinada ao processamento de grandes volumes de transações digitais.",
+      "impact": "Prestadores de serviços digitais e fornecedores de software podem avaliar o novo leiaute e planejar integrações, sem presumir obrigatoriedade imediata.",
+      "url": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais",
       "image": "",
       "verified": true
     },
@@ -148,30 +173,6 @@
       "summary": "A Receita divulgou a IN RFB 2.355/2026, que disciplina o Pedido de Utilização de Créditos (PUC) para compensar débitos próprios da CBS com saldos elegíveis de PIS/Pasep e Cofins disponíveis em 31 de dezembro de 2026. O procedimento utiliza o PER/DCOMP e depende de deferimento.",
       "impact": "Conferir os saldos registrados na EFD-Contribuições e planejar o aproveitamento dos créditos no fluxo de caixa de 2027.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "cbs-apis-darf-2026-12-11",
-      "title": "Receita libera APIs para emissão de DARF na apuração assistida da CBS",
-      "source": "Receita Federal",
-      "published": "2026-12-11",
-      "category": "Impostos",
-      "summary": "A Receita disponibilizou serviços de emissão de DARF para pagamento como contribuinte e recolhimento como adquirente nos ambientes de produção restrita e beta, além de atualizar a documentação de integração.",
-      "impact": "Equipes fiscais e de TI podem testar a geração de DARF e adaptar o leiaute de entrada de dados; a liberação não constitui nova obrigação de pagamento.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/liberadas-novas-apis-para-apuracao-de-cbs",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "cbs-fechamento-beta-2026-12-11",
-      "title": "Receita anuncia fechamento do ambiente beta da CBS em 14 de dezembro",
-      "source": "Receita Federal",
-      "published": "2026-12-11",
-      "category": "Impostos",
-      "summary": "A Receita anunciou o fechamento do ambiente beta a partir de 14 de dezembro para preparar a operação de 2027. O ambiente de produção restrita (piloto) permanecerá disponível para testes.",
-      "impact": "Planejar os testes de integração no ambiente piloto e considerar que as atualizações do beta não ficarão visíveis às empresas até a virada do ano.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-do-consumo-ambiente-beta-da-cbs-sera-fechado-a-partir-de-14-de-dezembro-para-preparar-entrada-em-producao/",
       "image": "",
       "verified": true
     }
