@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-23",
+  "researched_at": "2026-12-25",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -32,6 +32,30 @@
     "AGU"
   ],
   "articles": [
+    {
+      "id": "pnct-canal-2026-12-24",
+      "title": "Receita abre canal de manifestações técnicas sobre a reforma tributária",
+      "source": "Receita Federal / Estadão Conteúdo",
+      "published": "2026-12-24",
+      "category": "Impostos",
+      "summary": "A Receita anunciou formulário do PNCT 2027 para manifestações técnicas de entidades representativas habilitadas e do Conselho Federal de Contabilidade sobre dúvidas de interpretação tributária. As manifestações podem subsidiar orientações e normas.",
+      "impact": "Encaminhar dúvidas relevantes por meio das entidades habilitadas; o canal não cria novas obrigações fiscais.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "rfb-cgibs-emissao-2026-12-23",
+      "title": "Receita e CGIBS esclarecem que cronograma de emissão fiscal permanece mantido",
+      "source": "Ministério da Fazenda / Receita Federal / CGIBS",
+      "published": "2026-12-23",
+      "category": "Emissão",
+      "summary": "Comunicado conjunto esclarece que o adiamento da cobrança dos novos tributos não altera o cronograma de emissão com destaque de CBS e IBS, conforme os atos conjuntos citados no documento. A decisão judicial permanece sujeita a referendo do plenário.",
+      "impact": "Manter a adequação dos emissores e os testes de faturamento, mesmo durante a prorrogação da cobrança.",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/comite-gestor-do-IBS-e-receita-federal-emitem-comunicado-conjunto-sobre-adiamento-da-reforma-tributaria/",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "stf-reforma-destaque-2026-12-22",
       "title": "Dino interrompe julgamento do adiamento da reforma tributária",
@@ -149,30 +173,6 @@
       "summary": "O Ato Conjunto RFB/CGIBS nº 15/2026, publicado no DOU em 15 de dezembro, estabelece regime transitório para as apurações de janeiro a outubro de 2027, com prazos ampliados para o saldo definitivo e recolhimento estimado conforme as condições do ato. Não altera alíquotas nem abrange a importação de bens materiais.",
       "impact": "Revisar o calendário de pagamentos e as projeções de fluxo de caixa de 2027, sem confundir a extensão do prazo do saldo definitivo com dispensa geral de recolhimento.",
       "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "pgdas-api-2026-12-15",
-      "title": "Receita divulga documentação da nova API do PGDAS-D",
-      "source": "Receita Federal",
-      "published": "2026-12-15",
-      "category": "Impostos",
-      "summary": "A Receita divulgou a documentação da nova API do PGDAS-D, com disponibilidade anunciada para 1º de fevereiro de 2027, para declarações referentes a janeiro de 2027.",
-      "impact": "Equipes contábeis e fornecedores de software podem preparar as integrações para o novo serviço do Simples Nacional.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "dfe-ato-conjunto-12-2026-12-14",
-      "title": "Receita e CGIBS consolidam regras de 18 documentos fiscais eletrônicos",
-      "source": "Receita Federal",
-      "published": "2026-12-14",
-      "category": "Emissão",
-      "summary": "A Receita anunciou a publicação do Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro, que reúne procedimentos de emissão e eventos fiscais de 18 documentos, incluindo NF-e, NFS-e e CT-e, sem alterar alíquotas ou bases de cálculo.",
-      "impact": "Revisar os procedimentos fiscais aplicáveis às operações da empresa e acompanhar a adequação dos sistemas, sem presumir necessidade de refazer integrações já desenvolvidas.",
-      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/reforma-tributaria-receita-federal-e-comite-gestor-do-ibs-consolidam-regras-sobre-documentos-fiscais-eletronicos",
       "image": "",
       "verified": true
     }
