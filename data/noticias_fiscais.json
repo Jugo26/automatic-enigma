@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-25",
+  "researched_at": "2026-12-27",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -41,6 +41,18 @@
       "summary": "A Receita anunciou formulário do PNCT 2027 para manifestações técnicas de entidades representativas habilitadas e do Conselho Federal de Contabilidade sobre dúvidas de interpretação tributária. As manifestações podem subsidiar orientações e normas.",
       "impact": "Encaminhar dúvidas relevantes por meio das entidades habilitadas; o canal não cria novas obrigações fiscais.",
       "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "nfe-nt-2026-12-24",
+      "title": "Portal NF-e divulga notas técnicas sobre cadastro de contribuintes e preço de gôndola",
+      "source": "Portal NF-e / SVRS",
+      "published": "2026-12-24",
+      "category": "Emissão",
+      "summary": "Em 24 de dezembro, o portal publicou a NT 2026.007 v1.12, relativa à emissão por contribuinte sem inscrição estadual e validações cadastrais, e a NT 2026.012 v1.00, sobre valor final do produto (preço de gôndola).",
+      "impact": "Avaliar as alterações técnicas aplicáveis aos emissores de NF-e e verificar os cronogramas específicos antes de implantar mudanças.",
+      "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
       "image": "",
       "verified": true
     },
@@ -161,18 +173,6 @@
       "summary": "Segundo AutoData, o plano apresentado pelo Sindipeças ao governo reúne 41 propostas de desenvolvimento e inclui pedidos de tarifas maiores e exigências de nacionalização diante da concorrência de importados chineses. São reivindicações setoriais, não medidas aprovadas.",
       "impact": "Acompanhar eventual evolução das propostas e seus possíveis efeitos sobre a composição dos fluxos de importação e produção nacional.",
       "url": "https://www.autodata.com.br/noticias/2026/12/17/ano-termina-com-pedido-de-socorro-da-industria/143085/",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "cbs-ibs-prazos-2026-12-16",
-      "title": "Receita e CGIBS ampliam prazo para pagamento definitivo de CBS e IBS em 2027",
-      "source": "Ministério da Fazenda / CGIBS",
-      "published": "2026-12-16",
-      "category": "Impostos",
-      "summary": "O Ato Conjunto RFB/CGIBS nº 15/2026, publicado no DOU em 15 de dezembro, estabelece regime transitório para as apurações de janeiro a outubro de 2027, com prazos ampliados para o saldo definitivo e recolhimento estimado conforme as condições do ato. Não altera alíquotas nem abrange a importação de bens materiais.",
-      "impact": "Revisar o calendário de pagamentos e as projeções de fluxo de caixa de 2027, sem confundir a extensão do prazo do saldo definitivo com dispensa geral de recolhimento.",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027",
       "image": "",
       "verified": true
     }
