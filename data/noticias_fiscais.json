@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-27",
+  "researched_at": "2026-12-28",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -29,7 +29,8 @@
     "STF",
     "InfoMoney",
     "Estadão Conteúdo",
-    "AGU"
+    "AGU",
+    "Portal Nacional do CT-e"
   ],
   "articles": [
     {
@@ -53,6 +54,30 @@
       "summary": "Em 24 de dezembro, o portal publicou a NT 2026.007 v1.12, relativa à emissão por contribuinte sem inscrição estadual e validações cadastrais, e a NT 2026.012 v1.00, sobre valor final do produto (preço de gôndola).",
       "impact": "Avaliar as alterações técnicas aplicáveis aos emissores de NF-e e verificar os cronogramas específicos antes de implantar mudanças.",
       "url": "https://dfe-portal.svrs.rs.gov.br/Nfe/Documentos",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "cte-nt-2026-12-24",
+      "title": "CT-e recebe novas notas técnicas sobre preço final e Simples Nacional",
+      "source": "Portal Nacional do CT-e / SVRS",
+      "published": "2026-12-24",
+      "category": "Emissão",
+      "summary": "O Portal Nacional do CT-e publicou as NTs 2027.001 v1.00 e 2026.005 v1.02 em 24 de dezembro. A primeira trata de campos de valor final com IBS e CBS, validações de complementos e ajustes de cronograma; a segunda posterga datas de regras de validação do Simples Nacional.",
+      "impact": "Revisar leiautes XML, cálculos de faturamento de fretes e validações dos emissores conforme os cronogramas técnicos, sem presumir vigência imediata.",
+      "url": "https://www.cte.fazenda.gov.br/portal/listaConteudo.aspx?tipoConteudo=Y0nErnoZpsg%3D",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "nfe-rtc-nt-2026-12-24",
+      "title": "NF-e atualiza notas técnicas de eventos e validações da reforma tributária",
+      "source": "Portal Nacional da NF-e / SVRS",
+      "published": "2026-12-24",
+      "category": "Emissão",
+      "summary": "O Portal Nacional da NF-e registra a publicação das NTs 2026.011 v1.01 e 2025.002 v1.62 em 24 de dezembro, relativas aos eventos da reforma tributária e às regras de validação de NF-e e NFC-e.",
+      "impact": "Revisar a compatibilidade dos emissores com as novas versões e acompanhar os respectivos cronogramas técnicos.",
+      "url": "https://www.nfe.fazenda.gov.br/portal/listaConteudo.aspx?AspxAutoDetectCookieSupport=1&tipoConteudo=04BIflQt1aY%3D",
       "image": "",
       "verified": true
     },
@@ -149,30 +174,6 @@
       "summary": "Em 17 de dezembro, seis ministros votaram pela manutenção da decisão cautelar de Dias Toffoli nas ADIs 8053 e 8071. O julgamento virtual ainda estava em andamento, com encerramento previsto para 18 de dezembro. A decisão não cria nova alíquota.",
       "impact": "Manter os preparativos fiscais para janeiro de 2027 e acompanhar o encerramento do julgamento, sem presumir adiamento.",
       "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "jetour-emplacamentos-2026-12-17",
-      "title": "Jetour alcança 10 mil emplacamentos e planeja produção nacional em 2027",
-      "source": "Automotive Business",
-      "published": "2026-12-17",
-      "category": "Montadoras",
-      "summary": "A marca informou 10 mil emplacamentos no Brasil em nove meses e planos de produzir os SUVs T1 e T2 no Rio de Janeiro em 2027. Os investimentos anunciados totalizam R$ 800 milhões, incluindo pesquisa e desenvolvimento.",
-      "impact": "Acompanhar a implantação da fábrica e a expansão da rede para avaliar oportunidades de transporte de veículos, sem pressupor contratos ou volumes futuros.",
-      "url": "https://www.automotivebusiness.com.br/noticias/jetour-chega-a-10-mil-veiculos-emplacados-no-brasil",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "sindipecas-barreiras-2026-12-17",
-      "title": "Sindipeças apresenta propostas de proteção comercial à indústria automotiva",
-      "source": "AutoData",
-      "published": "2026-12-17",
-      "category": "Montadoras",
-      "summary": "Segundo AutoData, o plano apresentado pelo Sindipeças ao governo reúne 41 propostas de desenvolvimento e inclui pedidos de tarifas maiores e exigências de nacionalização diante da concorrência de importados chineses. São reivindicações setoriais, não medidas aprovadas.",
-      "impact": "Acompanhar eventual evolução das propostas e seus possíveis efeitos sobre a composição dos fluxos de importação e produção nacional.",
-      "url": "https://www.autodata.com.br/noticias/2026/12/17/ano-termina-com-pedido-de-socorro-da-industria/143085/",
       "image": "",
       "verified": true
     }
