@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-28",
+  "researched_at": "2026-12-29",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -33,6 +33,18 @@
     "Portal Nacional do CT-e"
   ],
   "articles": [
+    {
+      "id": "reforma-pendencias-tecnologia-2026-12-29",
+      "title": "Entidades de tecnologia apontam 37 pendências na reforma tributária",
+      "source": "Folha de S.Paulo",
+      "published": "2026-12-29",
+      "category": "Impostos",
+      "summary": "Relatório de cinco entidades de tecnologia, divulgado pela Folha em 29 de dezembro, aponta que 37 de 38 questões encaminhadas às autoridades continuam abertas. As entidades solicitam ferramentas completas de cálculo, documentação estável e prazo mínimo de testes de 60 dias antes de cada nova obrigação. São reivindicações setoriais, não novas regras vigentes.",
+      "impact": "Acompanhar a disponibilização das ferramentas e reservar tempo para validar integrações de faturamento; não presumir novo adiamento.",
+      "url": "https://www1.folha.uol.com.br/mercado/2026/12/entidades-apontam-37-pendencias-ainda-em-aberto-na-reforma-tributaria.shtml",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "pnct-canal-2026-12-24",
       "title": "Receita abre canal de manifestações técnicas sobre a reforma tributária",
@@ -162,18 +174,6 @@
       "summary": "A GM anunciou a aquisição da unidade de Horizonte (CE) e investimento na modernização da fábrica. A conclusão da transação está prevista para 2027 e depende de análise do Cade.",
       "impact": "Acompanhar a conclusão da aquisição e a ampliação da capacidade industrial para avaliar possíveis mudanças nos fluxos de transporte de veículos.",
       "url": "https://www.automotivebusiness.com.br/noticias/general-motors-compra-montadora-pace-onde-investira-r-14-bilhao",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "stf-reforma-maioria-2026-12-17",
-      "title": "STF forma maioria contra adiamento da reforma tributária",
-      "source": "JOTA / STF",
-      "published": "2026-12-17",
-      "category": "Impostos",
-      "summary": "Em 17 de dezembro, seis ministros votaram pela manutenção da decisão cautelar de Dias Toffoli nas ADIs 8053 e 8071. O julgamento virtual ainda estava em andamento, com encerramento previsto para 18 de dezembro. A decisão não cria nova alíquota.",
-      "impact": "Manter os preparativos fiscais para janeiro de 2027 e acompanhar o encerramento do julgamento, sem presumir adiamento.",
-      "url": "https://www.jota.info/tributos/reforma-tributaria-stf-forma-maioria-para-negar-adiamento-da-aplicacao-da-cbs-e-ibs",
       "image": "",
       "verified": true
     }
