@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-29",
+  "researched_at": "2026-12-30",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -30,7 +30,8 @@
     "InfoMoney",
     "Estadão Conteúdo",
     "AGU",
-    "Portal Nacional do CT-e"
+    "Portal Nacional do CT-e",
+    "Diário Oficial da União"
   ],
   "articles": [
     {
@@ -42,6 +43,18 @@
       "summary": "Relatório de cinco entidades de tecnologia, divulgado pela Folha em 29 de dezembro, aponta que 37 de 38 questões encaminhadas às autoridades continuam abertas. As entidades solicitam ferramentas completas de cálculo, documentação estável e prazo mínimo de testes de 60 dias antes de cada nova obrigação. São reivindicações setoriais, não novas regras vigentes.",
       "impact": "Acompanhar a disponibilização das ferramentas e reservar tempo para validar integrações de faturamento; não presumir novo adiamento.",
       "url": "https://www1.folha.uol.com.br/mercado/2026/12/entidades-apontam-37-pendencias-ainda-em-aberto-na-reforma-tributaria.shtml",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "rfb-cgibs-ato29-2026-12-29",
+      "title": "Receita e CGIBS publicam ato sobre alíquotas de CBS e IBS para 2027",
+      "source": "Diário Oficial da União / Receita Federal / CGIBS",
+      "published": "2026-12-29",
+      "category": "Impostos",
+      "summary": "O Ato Conjunto RFB/CGIBS nº 29, publicado em 29 de dezembro, estabelece parâmetros de alíquotas para 2027, incluindo referência de CBS de 10,5% e redução de 0,1 ponto percentual nas condições previstas no ato. O comunicado conjunto de 24 de dezembro orienta o destaque em teste a partir de janeiro, sem cobrança até 28 de fevereiro, conforme decisão judicial.",
+      "impact": "Revisar a parametrização tributária dos emissores e os redutores aplicáveis, distinguindo destaque em teste de recolhimento efetivo.",
+      "url": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-29-de-29-de-dezembro-de-2026-753086818",
       "image": "",
       "verified": true
     },
@@ -162,18 +175,6 @@
       "summary": "A Nota Técnica 011/2026, versão 1.00, apresenta o modelo NFS-e Digi e a tecnologia de Reporte de Operação de Consumo (ReOps), destinada ao processamento de grandes volumes de transações digitais.",
       "impact": "Prestadores de serviços digitais e fornecedores de software podem avaliar o novo leiaute e planejar integrações, sem presumir obrigatoriedade imediata.",
       "url": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "gm-pace-2026-12-18",
-      "title": "GM anuncia compra da fábrica da Pace e investimento de R$ 1,4 bilhão no Ceará",
-      "source": "Automotive Business",
-      "published": "2026-12-18",
-      "category": "Montadoras",
-      "summary": "A GM anunciou a aquisição da unidade de Horizonte (CE) e investimento na modernização da fábrica. A conclusão da transação está prevista para 2027 e depende de análise do Cade.",
-      "impact": "Acompanhar a conclusão da aquisição e a ampliação da capacidade industrial para avaliar possíveis mudanças nos fluxos de transporte de veículos.",
-      "url": "https://www.automotivebusiness.com.br/noticias/general-motors-compra-montadora-pace-onde-investira-r-14-bilhao",
       "image": "",
       "verified": true
     }
