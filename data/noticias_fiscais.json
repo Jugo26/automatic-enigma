@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "researched_at": "2026-12-30",
+  "researched_at": "2026-12-31",
   "source_status": "pesquisa_curada_com_fontes_verificadas",
   "sources_checked": [
     "Receita Federal",
@@ -34,6 +34,30 @@
     "Diário Oficial da União"
   ],
   "articles": [
+    {
+      "id": "simples-cgsn200-2026-12-30",
+      "title": "Simples Nacional mantém tributação de 2026 até fevereiro de 2027",
+      "source": "Receita Federal / Diário Oficial da União",
+      "published": "2026-12-30",
+      "category": "Impostos",
+      "summary": "A Receita Federal divulgou em 30 de dezembro a Resolução CGSN nº 200/2026, publicada no DOU em 29 de dezembro. A norma suspende temporariamente mudanças vinculadas à cobrança de IBS e CBS, mantendo as tabelas de 2026 em janeiro e fevereiro. A extinção do regime de caixa e o sublimite único não estão abrangidos pela suspensão.",
+      "impact": "Revisar a parametrização do Simples Nacional para janeiro e fevereiro, sem presumir adiamento das demais alterações.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-mudancas-na-tributacao-decorrentes-da-reforma-tributaria-ficam-para-marco-de-2027",
+      "image": "",
+      "verified": true
+    },
+    {
+      "id": "pnct-prorrogacao-2026-12-30",
+      "title": "Receita e CGIBS prorrogam programa de conformidade tributária até fevereiro",
+      "source": "Receita Federal / CGIBS",
+      "published": "2026-12-30",
+      "category": "Impostos",
+      "summary": "Em 30 de dezembro, a Receita informou que o Ato Conjunto RFB/CGIBS nº 28/2026 estende as regras do PNCT até 28 de fevereiro de 2027, com orientação e oportunidades de correção de inconsistências durante a adaptação.",
+      "impact": "Aproveitar o período adicional para testar sistemas e corrigir inconsistências, sem presumir dispensa geral de penalidades.",
+      "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-do-ibs-prorrogam-programa-que-protege-e-orienta-contribuintes-na-adaptacao-a-reforma-tributaria",
+      "image": "",
+      "verified": true
+    },
     {
       "id": "reforma-pendencias-tecnologia-2026-12-29",
       "title": "Entidades de tecnologia apontam 37 pendências na reforma tributária",
@@ -151,30 +175,6 @@
       "summary": "Em nota conjunta de 19 de dezembro, os órgãos anunciaram que pretendem propor ao STF um acordo para estender os testes até 1º de março de 2027. A mudança depende de homologação judicial; até lá, permanece o cronograma de 1º de janeiro de 2027.",
       "impact": "Manter os preparativos de faturamento e emissão fiscal para janeiro e acompanhar a decisão do STF antes de alterar o calendário de implantação.",
       "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "stf-reforma-referendo-2026-12-18",
-      "title": "STF conclui julgamento cautelar e mantém cronograma da reforma tributária",
-      "source": "Agência Brasil / STF",
-      "published": "2026-12-18",
-      "category": "Impostos",
-      "summary": "Em 18 de dezembro, o plenário virtual concluiu por 7 votos a 3 o julgamento dos pedidos de adiamento, mantendo a decisão cautelar do relator. O mérito das ações ainda será analisado.",
-      "impact": "Manter os preparativos para janeiro de 2027, sem contar com adiamento geral.",
-      "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
-      "image": "",
-      "verified": true
-    },
-    {
-      "id": "nfse-digi-nt011-2026-12-18",
-      "title": "NFS-e Nacional publica primeiro leiaute para plataformas e serviços digitais",
-      "source": "Portal Nacional da NFS-e",
-      "published": "2026-12-18",
-      "category": "Emissão",
-      "summary": "A Nota Técnica 011/2026, versão 1.00, apresenta o modelo NFS-e Digi e a tecnologia de Reporte de Operação de Consumo (ReOps), destinada ao processamento de grandes volumes de transações digitais.",
-      "impact": "Prestadores de serviços digitais e fornecedores de software podem avaliar o novo leiaute e planejar integrações, sem presumir obrigatoriedade imediata.",
-      "url": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais",
       "image": "",
       "verified": true
     }
